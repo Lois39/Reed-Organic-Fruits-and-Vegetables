@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reed Organic Foods & Vegetables</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.1/css/boxicons.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="left">
+            <i class='bx bx-envelope'></i> support@gmail.com
+        </div>
+        <div class="center">
+            <i class='bx bx-time'></i> Working Hours: Mon - Fri, 08 am - 05 pm  
+            <i class='bx bx-phone'></i> Call: +012 (345) 678.99
+        </div>
+        <div class="right">
+            <i class='bx bxl-facebook'></i>
+            <i class='bx bxl-twitter'></i>
+            <i class='bx bxl-instagram'></i>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <img src="../images/logo.jpg" alt="Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+        <i class='bx bx-bell notification-icon'></i> <!-- Notification Icon -->
+        <button class="consult-btn">Consultation</button>
+    </div>
+    <div class="menu-icon" onclick="toggleMenu()">
+        ☰
+    </div>
+    </nav>
+    
+    <div class="mobile-menu">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="mobile-actions">
+        <i class="notification-icon bx bx-bell"></i>
+        <button class="consult-btn">Consultation</button>
+    </div>
+</div>
+
+    <!-- Hero Section (Carousel) -->
+    <section class="hero">
+        <div class="carousel">
+            <button class="prev" onclick="prevSlide()">&#10094;</button>
+            <div class="carousel-slides">
+                <div class="slide active" style="background-image: url('../images/hero1.jpg');">
+                    <div class="hero-text">
+                        <h1>Organic Foods & Vegetables</h1>
+                        <p>25 Years of experience in agriculture farming</p>
+                        <button class="shop-btn">
+                    Shop now
+                        </button>
+                        <button class="learn-btn">Learn More</button>
+                    </div>
+                </div>
+                <div class="slide active" style="background-image: url('../images/hero2.jpg');">
+                    <div class="hero-text">
+                        <h1>Fresh & Healthy Vegetables</h1>
+                        <p>Directly from farm to your table</p>
+                        <button class="shop-btn">Shop Now</button>
+                        <button class="learn-btn">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            <button class="next" onclick="nextSlide()">&#10095;</button>
+        </div>
+    </section>
+    
+   <!-- Popular Foods and Vegetables Section -->
+<section class="popular-foods">
+    <div class="container">
+        <div class="top-section">
+            <div class="section-header">
+                <h3><span>Popular Foods And Vegetables</span></h3>
+                <h2>Quality Fruits & Vegetables</h2>
+            </div>
+            <div class="text">
+                <p>On the other hand we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment so blinded by desire.</p>
+            </div>
+        </div>
+
+        <div class="food-items">
+            <div class="food-card">
+                <img src="../images/orange.jpg" alt="Organic Fruits">
+                <p>Organic Fruits</p>
+                <div class="divider"></div>
+            </div>
+            <div class="food-card">
+                <img src="../images/mango.jpg" alt="Vegetables">
+                <p>Vegetables</p>
+                <div class="divider"></div>
+            </div>
+            <div class="food-card">
+                <img src="../images/sea-fish.jpg" alt="Sea Fish">
+                <p>Sea Fish's</p>
+                <div class="divider"></div>
+            </div>
+            <div class="food-card">
+                <img src="../images/crisp-bakery.jpg" alt="Crisp Bakery">
+                <p>Crisp Bakery</p>
+                <div class="divider"></div>
+            </div>
+            <div class="food-card">
+                <img src="../images/chicken-egg.jpg" alt="Chicken Egg">
+                <p>Chicken Egg</p>
+                <div class="divider"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about-section">
+    <div class="about-container">
+        <div class="about-images">
+            <img src="../images/farmer1.jpg" alt="Farmer Working" class="image1">
+            <img src="../images/farmer2.jpg" alt="Farmer Holding Vegetables" class="image2">
+            <div class="organic-badge">100% ORGANIC</div>
+            <img src="../images/farmer3.jpg" alt="Happy Farmer" class="image3">
+        </div>
+        <div class="about-text">
+            <h4 class="about-title">About Company</h4>
+            <h2>Organic & Healthy Foods Provider Farming</h2>
+            <div class="about-categories">
+                <p><strong>Agriculture & Foods</strong></p>
+                <p><strong>Vegetables & Fruits</strong></p>
+            </div>
+            <p class="about-description">
+                On the other hand, we denounce with righteous indignation and dislike men 
+                who are beguiled and demoralized by the charms of pleasure of the moment so 
+                blinded by desire, that they cannot foresee the pain.
+            </p>
+            <div class="about-founder">
+                <img src="../images/ceo.jpg" alt="Founder" class="founder-img">
+                <div>
+                    <h5>Michael D. Foreman</h5>
+                    <p class="founder-title">CEO & Founder</p>
+                </div>
+                <img src="../images/signature.jpg" alt="Signature" class="signature">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="offer-section">
+    <div class="offer-container">
+        <div class="offer-card">
+            <p class="offer-discount">35% Off Foods</p>
+            <h3>Organic Vegetables</h3>
+            <p class="offer-text">Best Foods For Your Family</p>
+            <a href="#" class="shops-btn">Shop Now →</a>
+            <img src="../images/broccoli.png" alt="Organic Vegetables" class="offer-img">
+        </div>
+        <div class="offer-card">
+            <p class="offer-discount">35% Off Foods</p>
+            <h3>Fresh Organic Fruits</h3>
+            <p class="offer-text">Best Foods For Your Family</p>
+            <a href="#" class="shops-btn">Shop Now →</a>
+            <img src="../images/oranges.png" alt="Fresh Organic Fruits" class="offer-img">
+        </div>
+        <div class="offer-card">
+            <p class="offer-discount">35% Off Foods</p>
+            <h3>Ripe Strawberries</h3>
+            <p class="offer-text">Best Foods For Your Family</p>
+            <a href="#" class="shops-btn">Shop Now →</a>
+            <img src="../images/strawberry.png" alt="Ripe Strawberries" class="offer-img">
+        </div>
+    </div>
+</section>
+
+<section class="products">
+    <h2>Fresh From Our Farm</h2>
+    <h1>Our <span>Products</span></h1>
+
+    <div class="product-filters">
+        <button class="active">All Product</button>
+        <button>Vegetables</button>
+        <button>Fruits</button>
+        <button>Bread</button>
+        <button>Juices</button>
+        <button>Tea</button>
+    </div>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="../images/mango.jpg" alt="Peach">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="price">$43.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/orange.jpg" alt="Oranges">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p class="price">$12.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/banana.jpg" alt="Bananas">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="price">$2.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/apple.jpg" alt="Oranges">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p class="price">$20.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/watermelon.jpg" alt="Avocado">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p class="price">$20.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/grapes.jpg" alt="Apples">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p class="price">$15.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/strawberries.jpg" alt="Blackberries">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="price">$35.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/broccoli.png" alt="Broccli">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="price">$35.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/crisp-bakery.jpg" alt="Bread">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p class="price">$35.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/chicken-egg.jpg" alt="Cabbage">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="price">$35.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/pineapple.jpg" alt="Juice">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p class="price">$5.00</p>
+        </div>
+
+        <div class="product-card">
+            <img src="../images/sea-fish.jpg" alt="Juice">
+            <h3>Organic Strawberry Fruits</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="price">$5.00</p>
+        </div>
+    </div>
+
+    <button class="load-more">Load More</button>
+</section>
+
+<section class="testimonial-section">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonials">
+        <div class="testimonial">
+            <p>
+                “I have been purchasing from this store for over a year now, and I must say, the quality of their organic produce is simply outstanding.
+                The fruits and vegetables are always fresh, and the flavors are so much richer compared to regular store-bought options.”
+            </p>
+            <h4>John Doe</h4>
+        </div>
+        <div class="testimonial">
+            <p>
+                “This is by far the best organic food supplier I have come across! The variety of products is impressive, and I love how everything is sourced 
+                directly from local farms. The vegetables were incredibly fresh and delicious!”
+            </p>
+            <h4>Jane Smith</h4>
+        </div>
+        <div class="testimonial">
+            <p>
+                “Great experience shopping here! The delivery was fast, the packaging was eco-friendly, and the fruits were delicious.
+                I will definitely be a returning customer!”
+            </p>
+            <h4>Mark Johnson</h4>
+        </div>
+    </div>
+</section>
+
+<section class="blog">
+    <div class="container">
+        <div class="section-header">
+            <h3>Latest News & Articles</h3>
+            <h2>Read Our Blog</h2>
+        </div>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="../images/blog1.jpg" alt="Blog 1">
+                <div class="blog-content">
+                    <h3>10 Best Organic Fruits for Your Health</h3>
+                    <p>Discover the top organic fruits that provide essential nutrients for a healthier lifestyle...</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="../images/blog2.jpg" alt="Blog 2">
+                <div class="blog-content">
+                    <h3>How to Choose the Freshest Organic Products</h3>
+                    <p>Learn the secrets to selecting the freshest organic fruits and vegetables at your local market...</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="../images/blog3.jpg" alt="Blog 3">
+                <div class="blog-content">
+                    <h3>The Benefits of Eating Organic Food</h3>
+                    <p>Understand why organic food is a healthier choice for you and your family...</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-about">
+                <h3>About Us</h3>
+                <p>We provide the freshest and healthiest organic fruits. Quality is our priority, and we ensure farm-to-table freshness.</p>
+                <div class="social-icons">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class='bx bx-map'></i> 123 Organic Street, Green City</li>
+                    <li><i class='bx bx-phone'></i> +1 234 567 890</li>
+                    <li><i class='bx bx-envelope'></i> info@organicfruit.com</li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe for the latest updates and offers.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Organic Fruits. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
